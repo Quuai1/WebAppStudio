@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alpha Web App Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div>
+        <span class="badge">HTML5 / CSS3 / ES6</span>
+        <h1>WEB APP STUDIO</h1>
+      </div>
+      <button id="accentBtn" class="btn btn-accent">CYCLE ACCENT</button>
+    </header>
+
+    <section class="metrics">
+      <article class="card">
+        <div class="label">TOTAL TASKS</div>
+        <div id="metricTotal" class="value">0</div>
+      </article>
+      <article class="card">
+        <div class="label">COMPLETED</div>
+        <div id="metricDone" class="value accent">0</div>
+      </article>
+      <article class="card">
+        <div class="label">COMPLETION</div>
+        <div id="metricPct" class="value">0%</div>
+      </article>
+    </section>
+
+    <section class="composer card">
+      <input id="taskInput" type="text" placeholder="Add a sprint task..." autocomplete="off" />
+      <button id="addBtn" class="btn btn-primary">ADD</button>
+    </section>
+
+    <section class="card list-card">
+      <div class="list-head">
+        <span>SPRINT BACKLOG (LOCALSTORAGE)</span>
+        <button id="clearDoneBtn" class="btn btn-ghost">CLEAR DONE</button>
+      </div>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Alpha Coding default ignores
+build/
+.gradle/
+.kls/
+.alpha_*
+.nomedia
+__pycache__/
+*.apk
+*.jks
+*.keystore
